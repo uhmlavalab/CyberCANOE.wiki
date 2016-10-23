@@ -16,4 +16,5 @@
 [[/images/customPackage.png]]
 4. Navigate to where you saved the **CyberCANOE** package file and select **Open**.
 5. Select **Import**.
+
 [[/images/import.png]]

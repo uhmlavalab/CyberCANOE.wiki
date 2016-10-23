@@ -12,16 +12,28 @@ The **CC_CANOE** script attached to the **CC_CANOE** game object allows you to c
 
 [[/images/canoeScript.png]]
 
-- **Select Camera** - Select which camera to use.
-- **Destiny Camera Index** - Change view to different cameras of Destiny.
-- **Enable Stereo** - Enable/Disable stereoscopic.
-- **Interaxial** -  Interpupillary distance in meters.
-- **Apply Gravity** - Enable or disable gravity the Canoe/Player experiences. Does not affect other objects in the scene.
-- **Navigation Settings** - Set the navigation speed of the simulator controls. (Only affects WASD key movement)
-- **Simulator Active Wand** - Set the current active wand.
-- **Wand Model** - The wand model you wish to be visible.
-- **Show Screen** -  Enable/Disable the visibility of the CyberCANOE's Screens.
-- **Click Here Before Building** - Click this button before building your project for Innovator or Destiny. This ensures miscellaneous settings are correct.
+- **Select Camera** 
+  - Select which camera to use
+- **Enable Stereo** 
+  - Enable/Disable stereoscopic
+- **Interaxial** 
+  - Interpupillary distance in millimeters
+- **Destiny Camera Index** 
+  - Change view to different cameras of Destiny
+- **Selected Wand** 
+  - Sets the current active wand for the simulator
+- **Wand Model** 
+  - The wand model you wish to be visible
+- **Movement Speed** 
+  - Set the movement speed of the simulator controls (Only affects WASD key movement)
+- **Rotational Speed** 
+  - Set the rotation speed of the simulator controls (Only affects WASD key movement)
+- **Show Screen** 
+  -  Enable/Disable the visibility of the CyberCANOE's Screens.
+- **Apply Gravity** 
+  - Enable or disable gravity the Canoe/Player experiences. Does not affect other objects in the scene
+- **Click Here Before Building** 
+  - Click this button before building your project for Innovator or Destiny. This ensures miscellaneous settings are correct
 
 ---
 

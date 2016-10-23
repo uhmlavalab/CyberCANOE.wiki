@@ -1,8 +1,9 @@
 ## Simulator Controls
 The CyberCANOE package comes with a **Simulator** when you are not able to use Innovator or Destiny. The Simulator allows you control the wands with your keyboard.  
 To access the **Simulator** help menu in game hit the **?** key. 
+**Enlarge the image below by clicking it.**
 
-[[/images/simulatorControls.png]]
+<a href="https://github.com/uhmlavalab/CyberCANOE/wiki/images/simulatorControls.png"><img src="https://github.com/uhmlavalab/CyberCANOE/wiki/images/simulatorControls.png"></a>
 
 ---
   
@@ -63,14 +64,14 @@ There are only two classes you have to directly interface with within your scrip
    - **GetAxis(Wand wand, WandAxis axis)** 
      - Returns a float number of the 'Axis' for the specified Wand. 
 
-##### The following are identifers for interfacing with CC_INPUT
+### The following are identifers/enumberators for interfacing with CC_INPUT
 
- - ##### Wand
+ - #### Wand
   - **Left** 
     - The left Wand of the CyberCANOE
   - **Right**
     - The right Wand of the CyberCANOE
- - ##### WandButton
+ - #### WandButton
   - **X**
     - The Wand's 'X' button
   - **O**
@@ -85,7 +86,7 @@ There are only two classes you have to directly interface with within your scrip
     - The Wand's 'directional pad down' button
   - **Left**
     - The Wand's 'directional pad deft' button
- - ##### WandAxis
+ - #### WandAxis
   - **XAxis**
     - The Wand's joystick X axis
   - **YAxis**

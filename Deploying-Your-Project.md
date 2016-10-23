@@ -1,0 +1,36 @@
+## Innovator
+Building your project for Innovator is no different than building a normal Unity project except for a few more steps.  
+
+1. Once you are ready to build you project click on the **CLICK HERE BEFORE BUILDING** button on the CC_CANOE game object. This will ensure miscellaneous settings are correctly set for Innovator and Destiny.   
+[[/images/buildClick.png]]
+2. Select **Build Settings** (menu: **File > Build Settings**).  
+[[/images/fileBuild]]
+3. Click on **Add Current** to add your current scene, then click on **Build**.  
+[[/images/buildSettings]]
+4. Create a new folder and locate it somewhere you can find later. 
+[[/images/newFolder.png]]
+5. Name your application's **.exe** file. Click **Save**.
+[[/images/buildName.png]]
+6. Move your applications's build folder onto **Innovator** and launch your application. Innovator will properly handle displaying your project correctly.
+
+## Destiny
+Deploying your project to Destiny is a little different. Since Destiny uses Unity's cluster rendering, you will have to build your project on a computer with a Cluster Enabled Professional License. You will have to bring your applicatoins **PROJECT FOLDER** to the LAVA lab and build your project on Lono. Lono is a computer attached to Destiny that manages Destiny's computers.
+  
+1. The default location Unity stores your different project folders on Windows is under C:\Users\"username"\Documents\. The inside of an individual project folder should look something like below. Copy this folder on to a USB stick and copy it onto Lono. 
+[[/images/projFolder]]
+2. Open your project with the Unity Editor that is installed on Lono.
+3. Once you are ready to build you project click on the **CLICK HERE BEFORE BUILDING** button on the CC_CANOE game object. This will ensure miscellaneous settings are correctly set for Innovator and Destiny.   
+[[/images/buildClick.png]]
+4. Select **Build Settings** (menu: **File > Build Settings**).  
+[[/images/fileBuild]]
+5. Click on **Add Current** to add your current scene, then click on **Build**.  
+[[/images/buildSettings]]
+6. Create a new folder and locate it somewhere you can find later. 
+[[/images/newFolder.png]]
+7. Name your application's **.exe** file **EXACTLY** the same as the folder's name. Click **Save**.
+[[/images/buildName.png]]
+8. Exit Unity and launch an application on Lono called **FolderMonitor**
+9. Select browse and find your application's build folder you just made in step 6. 
+10. **FolderMonitor** will now distrubute your application to all of Destiny's computers.
+11. Launch your application using the Destiny Controller.
+

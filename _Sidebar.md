@@ -7,7 +7,13 @@
   - [Remove Previous Version](https://github.com/uhmlavalab/CyberCANOE/wiki/Remove-Previous-Version)
 - [Setup](https://github.com/uhmlavalab/CyberCANOE/wiki/setup)
 - [How To Use](https://github.com/uhmlavalab/CyberCANOE/wiki/How-to-Use)
+  - [Simulator Controls](https://github.com/uhmlavalab/CyberCANOE/wiki/How-to-Use#simulator-controls)
+  - [Settings](https://github.com/uhmlavalab/CyberCANOE/wiki/How-to-Use#inspector-settings)
+  - [Interfacing with API](https://github.com/uhmlavalab/CyberCANOE/wiki/How-to-Use#interfacing-with-the-api)
+  - [CCaux](https://github.com/uhmlavalab/CyberCANOE/wiki/How-to-Use#interfacing-with-the-api)
 - [Deploying Your Project](https://github.com/uhmlavalab/CyberCANOE/wiki/Deploying-Your-Project)
+  - [Innovator](https://github.com/uhmlavalab/CyberCANOE/wiki/Deploying-Your-Project#innovator)
+  - [Destiny](https://github.com/uhmlavalab/CyberCANOE/wiki/Deploying-Your-Project#destiny)
 
 ###Resources
 * [LAVA Homepage](http://lava.manoa.hawaii.edu/)  

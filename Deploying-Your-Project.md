@@ -30,7 +30,13 @@ Deploying your project to **Destiny** is a little different. Since **Destiny** u
 [[/images/newFolder.png]]
 7. Name your application's **.exe** file **EXACTLY** the same as the folder's name. Click **Save**.
 [[/images/buildName.png]]
-8. Exit Unity and launch an application on Lono called **FolderMonitor**
-9. Select browse and find your application's build folder you just made in **Step 6**. 
-10. **FolderMonitor** will now distrubute your application to all of Destiny's computers.
-11. Launch your application using the Destiny Controller. **Destiny** will properly handle displaying your project correctly.
+8. Exit Unity and launch an application on Lono called **CCDestinyUploader**
+[[/images/ccdu1]]
+9. Select browse.  
+[[/images/ccdu2]]
+10. Find your application's build folder you just made in **Step 6**. 
+[[/images/ccdu3]]
+11. Select **Upload**
+[[/images/ccdu4]] 
+12. **CCDestinyUploader** will now distrubute your application to all of Destiny's computers.
+13. Launch your application using the Destiny Controller.

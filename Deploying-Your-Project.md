@@ -32,7 +32,7 @@ Deploying your project to **Destiny** is a little different. Since **Destiny** u
 [[/images/buildName.png]]
 8. Exit Unity and launch an application on Lono called **CCDestinyUploader**
 [[/images/ccdu1.png]]
-9. Select browse.  
+9. Select **Select Folder**.  
 [[/images/ccdu2.png]]
 10. Find your application's build folder you just made in **Step 6**. 
 [[/images/ccdu3.png]]

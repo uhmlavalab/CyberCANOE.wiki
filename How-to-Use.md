@@ -108,8 +108,10 @@ CC_INPUT.GetButtonPress(Wand.Right, WandButton.O);
 
 ## CCaux_Scripts 
 These scripts are good places to see how the CyberCANOE API is interfaced with. Thye are located within the **CCaux_Scripts** folder (**Assets > CC_Assets > CCaux_Scripts**)
-  + **CCaux_Navigator.cs** 
+  + **CCaux_OmniNavigator.cs** 
     - Starts attached to the CC_CANOE prefab and allows you to move around the environment. This is just one example on how you can navigate within your scene.
+     + **CCaux_Navigator.cs** 
+    - Starts attached to the CC_CANOE prefab and allows you to move around the environment. This is just another example on how you can navigate within your scene.
   + **CCaux_LineDrawer.cs** 
     - Attached to the **VRWorld_LineDrawer** gameObject in the example scene. This script allows you to paint ribbons in the example scene.
   + **CCaux_Grabber.cs** 

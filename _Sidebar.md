@@ -1,7 +1,8 @@
 [[[images/logo.png]]](https://github.com/uhmlavalab/CyberCANOE/wiki)
 
-===============
-###Menu
+---
+
+### Menu
 - [Home](https://github.com/uhmlavalab/CyberCANOE/wiki)
 - [Installation](https://github.com/uhmlavalab/CyberCANOE/wiki/Installation)
   - [Remove Previous Version](https://github.com/uhmlavalab/CyberCANOE/wiki/Remove-Previous-Version)
@@ -14,7 +15,8 @@
 - [Deploying Your Project](https://github.com/uhmlavalab/CyberCANOE/wiki/Deploying-Your-Project)
   - [Innovator](https://github.com/uhmlavalab/CyberCANOE/wiki/Deploying-Your-Project#innovator)
   - [Destiny](https://github.com/uhmlavalab/CyberCANOE/wiki/Deploying-Your-Project#destiny)
+- [Changes](https://github.com/uhmlavalab/CyberCANOE/wiki/Changes)
 
-###Resources
+### Resources
 * [LAVA Homepage](http://lava.manoa.hawaii.edu/)  
 * [Unity Documentation](https://docs.unity3d.com/Manual/index.html)  

@@ -6,5 +6,5 @@ The Destiny-class CyberCANOE provides a stereoscopic resolution of 17280x7680, 1
 
 [[/images/destiny.png]]
 
-### Version 1.3 requires [**Unity 5.6**](https://unity3d.com/).(http://beta.unity3d.com/download/62e08e29dcf3/public_download.html).
+### Version 1.3 requires [**Unity 5.6**](https://unity3d.com/).
 

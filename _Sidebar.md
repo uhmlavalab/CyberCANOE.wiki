@@ -1,7 +1,5 @@
 [[[images/logo.png]]](https://github.com/uhmlavalab/CyberCANOE/wiki)
 
----
-
 ### Menu
 - [Home](https://github.com/uhmlavalab/CyberCANOE/wiki)
 - [Installation](https://github.com/uhmlavalab/CyberCANOE/wiki/Installation)

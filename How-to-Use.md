@@ -32,6 +32,8 @@ The **CC_CANOE** script attached to the **CC_CANOE** game object allows you to c
   -  Enable/Disable the visibility of the CyberCANOE's Screens.
 - **Apply Gravity** 
   - Enable or disable gravity the Canoe/Player experiences. Does not affect other objects in the scene
+- **Keyboard Controls** 
+  - Enable/disable all keyboard controls to allow developers to utilize the keyboard in their own projects.
 - **Click Here Before Building** 
   - Click this button before building your project for Innovator or Destiny. This ensures miscellaneous settings are correct
 
@@ -50,8 +52,10 @@ There are only two classes you have to directly interface with within your scrip
      - Returns the GameObject of the head
    - **CanoeGameObject()**
      - Returns the GameObject of the CC_CANOE
-   - **CanoeCharacterController() **
-     - Returns the CharacterController attached to CC_CANOE
+   - **RandomRange(int min, int max)**
+     - Random int between the range of min and max.
+   - **RandomRange(float min, float max)**
+     - Random float between the range of min and max.
 
  - #### CC_INPUT
    - **GetButtonPress(Wand wand, WandButton button)** 
@@ -66,32 +70,32 @@ There are only two classes you have to directly interface with within your scrip
 ### The following are identifers/enumberators for interfacing with CC_INPUT
 
  - **Wand**
-  - **Left** 
-    - The left Wand of the CyberCANOE
-  - **Right**
-    - The right Wand of the CyberCANOE
+   - **Left** 
+     - The left Wand of the CyberCANOE
+   - **Right**
+     - The right Wand of the CyberCANOE
  - **WandButton**
-  - **X**
-    - The Wand's 'X' button
-  - **O**
-    - The Wand's 'O' button
-  - **Shoulder**
-    - The Wand's 'shoulder' button
-  - **Up**
-    - The Wand's 'directional pad up' button
-  - **Right**
-    - The Wand's 'directional pad right' button
-  - **Down**
-    - The Wand's 'directional pad down' button
-  - **Left**
-    - The Wand's 'directional pad deft' button
+   - **X**
+     - The Wand's 'X' button
+   - **O**
+     - The Wand's 'O' button
+   - **Shoulder**
+     - The Wand's 'shoulder' button
+   - **Up**
+     - The Wand's 'directional pad up' button
+   - **Right**
+     - The Wand's 'directional pad right' button
+   - **Down**
+     - The Wand's 'directional pad down' button
+   - **Left**
+     - The Wand's 'directional pad deft' button
  - **WandAxis**
-  - **XAxis**
-    - The Wand's joystick X axis
-  - **YAxis**
-    - The Wand's joystick Y axis
-  - **Trigger**
-    - The Wand's joystick trigger axis
+   - **XAxis**
+     - The Wand's joystick X axis
+   - **YAxis**
+     - The Wand's joystick Y axis
+   - **Trigger**
+     - The Wand's joystick trigger axis
 
 #### Example script call: 
 ```c#
@@ -110,8 +114,8 @@ CC_INPUT.GetButtonPress(Wand.Right, WandButton.O);
 These scripts are good places to see how the CyberCANOE API is interfaced with. Thye are located within the **CCaux_Scripts** folder (**Assets > CC_Assets > CCaux_Scripts**)
   + **CCaux_OmniNavigator.cs** 
     - Starts attached to the CC_CANOE prefab and allows you to move around the environment. This is just one example on how you can navigate within your scene.
-     + **CCaux_Navigator.cs** 
-    - Starts attached to the CC_CANOE prefab and allows you to move around the environment. This is just another example on how you can navigate within your scene.
+  + **CCaux_Navigator.cs** 
+    - Another navigational script you can attach to the CC_CANOE game object. The controls for this are similar to modern First Person Shootrs.
   + **CCaux_LineDrawer.cs** 
     - Attached to the **VRWorld_LineDrawer** gameObject in the example scene. This script allows you to paint ribbons in the example scene.
   + **CCaux_Grabber.cs** 

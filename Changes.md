@@ -1,4 +1,4 @@
-### 1.3
+### 1.13
 - Added option to enable/disable keyboard simulator controls to allow users to have access to keyboard for their projects.
 - New control scheme for CCaux_Navigator. Use this script for controls similar to a First Person Shooter.
 - CCaux_OmniNavigator is set to be the default navigational controls on he CC_CANOE prefab.
@@ -15,5 +15,5 @@ CC_INPUT.RandomRange(int min, int max);
 CC_INPUT.RandomRange(float min, float max);
 ```
 
-### 1.2
+### 1.12
 - New CCaux_OmniNavigator control scheme script.

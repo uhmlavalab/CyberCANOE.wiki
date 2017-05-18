@@ -6,6 +6,7 @@
 - A bird model is attached as a cursor to the CCaux_OmniNavigator to help users understand control scheme. 
     - When the user pulls the trigger the wand's model will change to the bird model. Will reset to previous model after trigger is released.
 - Changed CCaux_LineDrawer to be compatible with Unity 5.6.
+- Fixed Destiny screen rotations. Before CC_DESTINY_SCREENS parent rotated -150', now set to 0 and all child screens have been fixed accordingly.
 - Unity's Random class is currently not synced between nodes. Use the following methods for the time being.
 ```c#
 //Returns an int value between min and max. Inclusive

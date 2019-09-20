@@ -1,7 +1,7 @@
 ## Installing the CyberCANOE Package
-#### Version 1.13 requires [**Unity 5.6**](https://unity3d.com/).
+#### Version 1.14 requires [**Unity 5.6**](https://unity3d.com/).
 
-1. Download the **CyberCANOE** package from [here](https://github.com/uhmlavalab/CyberCANOE/raw/master/Packages/CyberCANOE_V1.13.unitypackage).
+1. Download the **CyberCANOE** package from [here](https://github.com/uhmlavalab/CyberCANOE/raw/master/Packages/CyberCANOE_V1.14.unitypackage).
 2. Open your Unity Project.
 3. Select **Custom Package** (menu: **Assets > Import Package > Custom Package**)
 4. Navigate to where you saved the **CyberCANOE** package file and select **Open**.
@@ -10,8 +10,8 @@
 ---
 
 ### With Pictures
-#### Version 1.13 requires [**Unity 5.6**](https://unity3d.com/).
-1. Download the **CyberCANOE** package from [here](https://github.com/uhmlavalab/CyberCANOE/raw/master/Packages/CyberCANOE_V1.13.unitypackage).
+#### Version 1.14 requires [**Unity 5.6**](https://unity3d.com/).
+1. Download the **CyberCANOE** package from [here](https://github.com/uhmlavalab/CyberCANOE/raw/master/Packages/CyberCANOE_V1.14.unitypackage).
 2. Open your Unity Project.
 3. Select **Custom Package** (menu: **Assets > Import Package > Custom Package**)
 [[/images/customPackage.png]]

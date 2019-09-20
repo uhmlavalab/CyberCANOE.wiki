@@ -2,9 +2,9 @@ The **Unity CyberCANOE Package** allows you to set up Unity projects for the Inn
 
 [[/images/innovator.png]]
 
-The Destiny-class CyberCANOE provides a stereoscopic resolution of 17280x7680, 14x the resolution of Innovator, as well as significantly improved image quality due to its use of OLED displays rather than LCDs. The system is also driven by 8 PCs each with a GeForce 980 graphics card, effectively giving it 4X the graphics capacity of Innovator. The 8 PCs work together in a cluster rendering setup that allows the PCs to display the same scene in-sync with each other. 
+The Destiny-class CyberCANOE provides a stereoscopic resolution of 17280x7680, 14x the resolution of Innovator, as well as significantly improved image quality due to its use of OLED displays rather than LCDs. The system is also driven by 8 PCs each with a GeForce 2080 Ti graphics card, effectively giving it 4X the graphics capacity of Innovator. The 8 PCs work together in a cluster rendering setup that allows the PCs to display the same scene in-sync with each other. 
 
 [[/images/destiny.png]]
 
-### Version 1.13 requires [**Unity 5.6**](https://unity3d.com/).
+### Version 1.14 requires [**Unity 5.6**](https://unity3d.com/).
 

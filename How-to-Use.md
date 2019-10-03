@@ -18,25 +18,25 @@ The **CC_CANOE** script attached to the **CC_CANOE** game object allows you to c
 
 [[/images/canoeScript.png]]
 - **Tracking Settings**
- - Select either **Vive** input system or **OptiTrack** input system
+  - Select either **Vive** input system or **OptiTrack** input system
 - **Camera Settings**
- - **Select Camera** - Select which camera to use
- - **Enable Stereo** - Enable/Disable stereoscopic
- - **Interaxial** - Interpupillary distance in millimeters
- - **Destiny Camera Index** - Change view to different cameras of Destiny; Useful to see how the application will look in each computer's view
- - **Camera Forward Tilt** - Change the forward tilt of the camera; Useful to correct the head tracker angle if the head tracker must be angled on the headpiece
+  - **Select Camera** - Select which camera to use
+  - **Enable Stereo** - Enable/Disable stereoscopic
+  - **Interaxial** - Interpupillary distance in millimeters
+  - **Destiny Camera Index** - Change view to different cameras of Destiny; Useful to see how the application will look in each computer's view
+  - **Camera Forward Tilt** - Change the forward tilt of the camera; Useful to correct the head tracker angle if the head tracker must be angled on the headpiece
 - **Wand Settings**
- - **Selected Wand** - Sets the current active wand for the simulator
- - **Wand Model** - The wand model you wish to be visible
- - _VIVE ONLY_ : **Dpad Type** - Select the Dpad type for the trackpad (Four/Eight Directions)
- - _VIVE ONLY_ : **Center Click Range** - Set the range of the center click on the trackpad (0.1 to 0.9)
+  - **Selected Wand** - Sets the current active wand for the simulator
+  - **Wand Model** - The wand model you wish to be visible
+  - _VIVE ONLY_ : **Dpad Type** - Select the Dpad type for the trackpad (Four/Eight Directions)
+  - _VIVE ONLY_ : **Center Click Range** - Set the range of the center click on the trackpad (0.1 to 0.9)
 - **Simulator Navigation Settings**
- - **Movement Speed** - Set the movement speed of the simulator controls (Only affects WASD key movement)
- - **Rotational Speed** - Set the rotation speed of the simulator controls (Only affects WASD key movement)
+  - **Movement Speed** - Set the movement speed of the simulator controls (Only affects WASD key movement)
+  - **Rotational Speed** - Set the rotation speed of the simulator controls (Only affects WASD key movement)
 - **Misc Settings**
- - **Show Screen** - Enable/Disable the visibility of the CyberCANOE's Screens
- - **Apply Gravity** - Enable or disable gravity the Canoe/Player experiences. Does not affect other objects in the scene
- - **Keyboard Controls** - Enable/disable all keyboard controls to allow developers to utilize the keyboard in their own projects
+  - **Show Screen** - Enable/Disable the visibility of the CyberCANOE's Screens
+  - **Apply Gravity** - Enable or disable gravity the Canoe/Player experiences. Does not affect other objects in the scene
+  - **Keyboard Controls** - Enable/disable all keyboard controls to allow developers to utilize the keyboard in their own projects
 
 ---
 

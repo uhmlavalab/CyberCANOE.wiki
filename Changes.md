@@ -1,3 +1,11 @@
+### 1.14
+- Added Vive support
+- Removed "CLICK BEFORE BUILD" button on CC_CANOE inspector
+    - "BeforeBuild" script added that automatically performs the same actions as the button before building procedures are executed
+- Added CC_HelloWorld example scene and assets to CC_Example 
+    - Located at **Assets > CC_Assets > CC_Example > CC_HelloWorld** 
+    - _NOTE_ : ExampleScene from previous versions currently nonfunctioning for unknown reasons.  The directory has since been renamed "UNDER CONSTRUCTION".
+
 ### 1.13
 - Added option to enable/disable keyboard simulator controls to allow users to have access to keyboard for their projects.
 - New control scheme for CCaux_Navigator. Use this script for controls similar to a First Person Shooter.
